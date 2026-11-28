@@ -1,6 +1,10 @@
-# MUSHU Wallet CLI for Solana
+# MUSHU Bot CLI for Solana
 
 `bot.py` is a Python command-line tool for a Solana mainnet wallet. You can swap SOL, USDC, and MUSHU, send any of the three to another wallet, or permanently burn part of your MUSHU balance. Each command handles one transaction. You review the amount and press **y** or **Y** to submit. Any other key cancels.
+
+## Disclaimer
+
+This is not financial advise. I created this bot with the help of ChatGPT and tested it as thoroughly as possible, although this doesn't guarantee that it's foolproof; it's best to use it with small amounts. 
 
 ## Set up on Windows 11
 
@@ -68,7 +72,7 @@ In a new Bash session, return to the repository folder and run `source .venv/bin
 
 ## Commands and examples
 
-On Linux with the virtual environment active, run each example after `python bot.py`. On Windows, run it after `.\.venv\Scripts\python.exe bot.py`. Command names are lowercase. Token symbols are case-insensitive. For transfers, replace `WALLET_ADDRESS` with the recipient's actual Solana wallet address, without angle brackets.
+On Linux with the virtual environment active, run each example after `python bot.py`. On Windows, run it after `.\.venv\Scripts\python.exe bot.py` or `py bot.py`. Command names are lowercase. Token symbols are case-insensitive. For transfers, replace `WALLET_ADDRESS` with the recipient's actual Solana wallet address, without angle brackets.
 
 ### Buy and sell
 
